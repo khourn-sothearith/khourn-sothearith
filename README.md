@@ -61,15 +61,16 @@
 
 ---
 
-## 🏆 GitHub Trophies
+## 🐍 Contribution Snake
 
 <p align="center">
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=khourn-sothearith&theme=onedark&no-frame=true&no-bg=true&margin-w=4&row=2"
-    width="100%"
-    alt="GitHub Trophies"
-  />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com" />
+    <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com" />
+    <img alt="github-snake" src="https://githubusercontent.com" />
+  </picture>
 </p>
+
 
 ---
 
