@@ -37,25 +37,28 @@
 
 ---
 
+
 ## 📊 GitHub Stats:
 
 <p align="center">
-  <table>
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.shion.dev/api?username=khourn-sothearith&theme=dark&hide_border=false&include_all_commits=false&count_private=false" />
-      </td>
-      <!-- This empty column creates the space between the boxes -->
-      <td width="10"></td> 
-      <td>
-        <img src="https://streak-stats.demolab.com/?user=khourn-sothearith&theme=dark&hide_border=false" />
-      </td>
-    </tr>
-  </table>
+  <img
+    src="https://github-readme-stats.shion.dev/api?username=khourn-sothearith&theme=dark&hide_border=false&include_all_commits=false&count_private=false"
+    alt="GitHub Stats"
+    width="360"
+  />
+  &nbsp;
+  <img
+    src="https://streak-stats.demolab.com/?user=khourn-sothearith&theme=dark&hide_border=false"
+    alt="GitHub Streak"
+    width="390"
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=khourn-sothearith&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Langs" />
+  <img
+    src="https://github-readme-stats.shion.dev/api/top-langs/?username=khourn-sothearith&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact"
+    alt="Top Languages"
+  />
 </p>
 
 
